@@ -35,3 +35,37 @@ You can disable all additional components:
 ![](http://gdriv.es/miscellaneous/github/grafico/git/Git-06.png)
 
 ![](http://gdriv.es/miscellaneous/github/grafico/git/Git-07.png)
+
+### Configuration of TortoiseGit
+Go to "Start Menu>All programs>TortoiseGit>Settings" and to the "General>Context Menu" entry on left. The following screen should appear:
+
+![](http://gdriv.es/miscellaneous/github/grafico/tortoisegit/TG-settings-01.png)
+
+Uncheck the "Select/deselect all" checkbox so that no checkboxes on the list are checked.
+
+Go to the "General>Set Extended Menu Item" entry on left. The following screen should appear:
+
+![](http://gdriv.es/miscellaneous/github/grafico/tortoisegit/TG-settings-02.png)
+
+Check all checkboxes on the list except the following:
+* Clone
+* Pull
+* Push
+* Commit
+* Diff
+* Show log
+* Switch/Checkout
+* Merge
+* Create Branch
+* Create Tag
+* Create repository here
+
+Go to the "Git" entry on the left. The following screen should appear:
+
+![](http://gdriv.es/miscellaneous/github/grafico/tortoisegit/TG-settings-03.png)
+
+In "Config Source", select "Global" and then set your name and email in the "User Info" textfields.
+
+Last, depending on your context, you may want to set up a proxy server on the "Network" entry on the left.
+
+Now clic on "OK" or "Apply". Congratulation, You now have Git and TortoiseGit installed and well set up.
