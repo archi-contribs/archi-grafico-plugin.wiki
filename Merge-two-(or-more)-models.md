@@ -1,0 +1,1 @@
+This requires a good understanding of the [[GRAFICO format|grafico]]. Be sure to read [[its description|grafico]] before trying anything.
