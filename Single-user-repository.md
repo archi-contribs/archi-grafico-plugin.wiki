@@ -1,0 +1,10 @@
+_In what follows, I will describe how to use [Git](http://git-scm.com) but any other Source Code Management system could be used instead. If you already use Git, go with your prefered tool. If you've never used it before, I would suggest you to install [TortoiseGit](tortoisegit.org). For this purpose, you can follow this [[document|How to setup a lightweight Git environment]]._
+
+The GRAFICO export format has been designed to be _Git friendly_. This is achieve through the use of multiple files (one per element or diagram) that Git can track and merge easily. This offers several advantages, even in a single user mode.
+
+### Overview
+Using Git and the GRAFICO export format allows you to:
+* Keep track of each changes you do on a model, anotate them and set "tags" for important versions.
+* Create "branches" for specific topic/projects, forked of the main model, and merge them when needed.
+
+### Git as an enhanced changelog
