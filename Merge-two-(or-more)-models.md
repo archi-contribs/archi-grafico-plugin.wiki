@@ -10,11 +10,12 @@ With the GRAFICO export format, you can easily copy (parts of) a model into anot
 1. Close the model.
 
 #### Preparation of the target model
-Nothing specific, just export the target model in GRAFICO (in the following I'll assume you did it into a folder named "**target**").
+1. Open the target model in Archi.
+1. Export the target model in GRAFICO (in the following I'll assume you did it into a folder named "**target**").
+1. Close the model.
 
 #### Merge of folder hierarchy
-Copy content of **source** into **target** with the important exception of the following files:
-
+* Copy content of **source** into **target** with the important exception of the following files:
 ````
 source\model\folder.xml
 source\model\application\folder.xml
@@ -27,5 +28,5 @@ source\model\motivation\folder.xml
 source\model\relations\folder.xml
 source\model\technology\folder.xml
 ````
-
-If source and target models have a common ancestor, you'll certainly have some other conflicts. In such case, you'll have to decide which version to keep. Most of copy tools (including copy operation from default Windows Explorer) offer to copy *and* create a backup of conflicting file. This allows you to then check conflicts using some diff tool ([winmerge](http://winmerge.org), [diffuse](http://diffuse.sourceforge.net), [p4merge](http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools)...).
+* If source and target models have a common ancestor, you'll certainly have some other conflicts. In such case, you'll have to decide which version to keep. Most of copy tools (including copy operation from default Windows Explorer) offer to copy *and* create a backup of conflicting file. This allows you to then check conflicts using some diff tool ([winmerge](http://winmerge.org), [diffuse](http://diffuse.sourceforge.net), [p4merge](http://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools)...).
+* You should now be able to import the **target** folder and see both models merged.
