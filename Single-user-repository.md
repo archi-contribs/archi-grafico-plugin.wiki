@@ -8,3 +8,8 @@ Using Git and the GRAFICO export format allows you to:
 * Create "branches" for specific topic/projects, forked of the main model, and merge them when needed.
 
 ### Git as an enhanced changelog
+This use-case involve the creation of one git repository per ArchiMate model. An advice is to group all these models inside a top level folder (the model repository).
+
+* Decide where you want to keep your models and create a top level folder for that purpose. In assume this folder is named "Archi Model Repository".
+* Open a model on Archi and export it in a folder inside "Archi Model Repository". Let's say you've just exported Archisurance model inside "Archi Model Repository\Archisurance".
+* Open an explorer window an right clic on "Archi Model Repository\Archisurance".
