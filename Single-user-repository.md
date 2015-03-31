@@ -8,8 +8,24 @@ Using Git and the GRAFICO export format allows you to:
 * Create "branches" for specific topic/projects, forked of the main model, and merge them when needed.
 
 ### Git as an enhanced changelog
-This use-case involve the creation of one git repository per ArchiMate model. An advice is to group all these models inside a top level folder (the model repository).
+This use-case involves the creation of one git repository per ArchiMate model. An advice is to group all these models inside a top level folder (the model repository).
 
-* Decide where you want to keep your models and create a top level folder for that purpose. In assume this folder is named "Archi Model Repository".
-* Open a model on Archi and export it in a folder inside "Archi Model Repository". Let's say you've just exported Archisurance model inside "Archi Model Repository\Archisurance".
-* Open an explorer window an right clic on "Archi Model Repository\Archisurance".
+* Decide where you want to keep your models and create a top level folder for that purpose. I assume this folder is named `Archi Model Repository`.
+* Open a model in Archi and export it in a folder inside `Archi Model Repository`. Let's say you've just exported Archisurance model inside `Archi Model Repository\Archisurance`.
+* Open an explorer window an right clic on `Archi Model Repository\Archisurance`.
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-01.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-02.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-03.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-04.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-05.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-06.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-07.png)
+
+![](http://gdriv.es/miscellaneous/github/grafico/howto/single-08.png)
